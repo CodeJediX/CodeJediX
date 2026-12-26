@@ -8,17 +8,29 @@ I build across software, computer vision, desktop and mobile applications, and d
 
 [Portfolio](https://stalwart-fenglisu-eb2115.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/pamindu-karunadasa) · [Kaggle](https://www.kaggle.com/pamindukarunadasa) · [All my links](https://linktr.ee/PaminduKarunadasa)
 
-## Selected work
+## Selected projects
 
-| Project | What I’m building |
+### Applied AI & computer vision
+
+| Project | Overview |
 | --- | --- |
-| [SignSpeak](https://github.com/CodeJediX/signspeak) | Sign recognition with webcam tracking, speech output, and a 3D hand viewer. Team Quantum-X project. |
-| [SignSpeak Junior](https://github.com/CodeJediX/signspeak-junior-ai-mobile) | A mobile communication prototype with vocabulary cards, sentence building, and speech playback. |
-| [LeafLens](https://github.com/CodeJediX/LeafLens_Project) | An image-classification prototype for paddy disease and tea-leaf assessment. |
-| [MAGEN](https://github.com/CodeJediX/Magen-AI-Assistant) | A Python desktop assistant combining voice commands, camera input, and a web dashboard. |
-| [CreateX 3.0](https://github.com/CodeJediX/cre8x-3-scrollytelling) | An interactive competition website with registration and participant workflows. |
+| [CataTriage AI](https://github.com/CodeJediX/CataTriage-AI) | Cataract research and auditable triage workflows with FastAPI, Supabase and native Android. |
+| [SlopeFlow LK](https://github.com/CodeJediX/slopeflow-lk) | Flood and landslide early-warning demo with Google ADK, 3D mapping and multilingual Android alerts. |
+| [SignSpeak](https://github.com/CodeJediX/signspeak) | Sign recognition with webcam tracking, speech output, and an articulated 3D hand viewer. Team Quantum-X project. |
+| [SignSpeak Junior](https://github.com/CodeJediX/signspeak-junior-ai-mobile) | Mobile communication prototype with vocabulary cards, sentence building, and speech playback. |
+| [LeafLens](https://github.com/CodeJediX/LeafLens_Project) | Image classification for paddy disease and tea-leaf assessment. |
 
-More context, project notes, and demonstrations are available in [my portfolio](https://stalwart-fenglisu-eb2115.netlify.app/#work).
+### Software, engineering & digital experiences
+
+| Project | Overview |
+| --- | --- |
+| [Aegis QuantEdge](https://github.com/CodeJediX/aegis-quantedge) | Portfolio optimization, downside risk and crisis stress testing in Python and Streamlit. Team QuantumX, 4th place at QuantEdge 1.0. |
+| [MAGEN](https://github.com/CodeJediX/Magen-AI-Assistant) | Python desktop assistant combining voice commands, camera input, and a web dashboard. |
+| [Moonsplice](https://github.com/CodeJediX/Moonsplice) | Windows media player with subtitle search, timeline previews and live audio visualization. |
+| [CreateX 3.0](https://github.com/CodeJediX/cre8x-3-scrollytelling) | Interactive competition website with registration and participant workflows. |
+| [Pouch Studio](https://github.com/CodeJediX/pouch-studio) | Interactive 3D laptop pouch viewer with rotation and zoom. |
+
+More project notes and demonstrations are available in [my portfolio](https://stalwart-fenglisu-eb2115.netlify.app/#work).
 
 ## Published dataset
 
